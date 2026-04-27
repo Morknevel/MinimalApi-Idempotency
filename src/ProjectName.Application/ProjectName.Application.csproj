@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <ItemGroup>
+        <PackageReference Include="AutoMapper" />
+        <PackageReference Include="FluentValidation.DependencyInjectionExtensions" />
+        <PackageReference Include="Scrutor" />
+        <PackageReference Include="Serilog.AspNetCore" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\ProjectName.Domain\ProjectName.Domain.csproj" />
+        <ProjectReference Include="..\ProjectName.SharedKernel\ProjectName.SharedKernel.csproj" />
+    </ItemGroup>
+</Project>

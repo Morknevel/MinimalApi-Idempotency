@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <ItemGroup>
+      <PackageReference Include="Serilog.AspNetCore" />
+    </ItemGroup>
+    <ItemGroup>
+      <ProjectReference Include="..\ProjectName.SharedKernel\ProjectName.SharedKernel.csproj" />
+    </ItemGroup>
+</Project>
